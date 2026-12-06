@@ -3,7 +3,7 @@
 
 
 ### Tools Used
-- SQL
+- SQL Server
 - Excel
 - Data Cleaning
 
