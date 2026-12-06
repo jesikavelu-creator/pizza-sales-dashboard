@@ -1,6 +1,6 @@
 # Pizza Sales Dashboard - SQL + Excel
 
-Pizza Sales data va Data Cleaning panni, SQL la Analysis panni, Excel la Dashboard create panniruken.
+
 
 ### Tools Used
 - SQL
